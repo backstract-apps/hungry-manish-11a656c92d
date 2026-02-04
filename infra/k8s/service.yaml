@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hungry-manish-11a656c92d-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: hungry-manish-11a656c92d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
